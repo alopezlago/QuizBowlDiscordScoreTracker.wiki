@@ -6,6 +6,7 @@ By default, the bot will start a game with tossups only. Here are the steps for 
 3. When someone buzzes in, the reader gives them a score by typing out the point total (-5, 0, 10, 15, 20). If the person gets the question wrong, the next person in the queue will be prompted.
     - If no one got the question correct, type in **!next**
     - If the current question is in a bad state and you need to clear all answers and the queue, type in !clear
+    - If bonuses are enabled, read the bonus, then score the bonus (see [[Playing with Bonuses]])
 4. Keep going until the end of the packet.
     - You can type **!score** to get the current scores
     - You can type in **!gameReport** to get a report of all buzzes during the game
