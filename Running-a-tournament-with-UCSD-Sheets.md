@@ -1,4 +1,4 @@
-## Running the tournament (TJ Sheets)
+## Running the tournament (UCSD Sheets)
 
 1. Follow the instructions for creating the UCSD scoresheets
 2. Create your tournament server
