@@ -24,3 +24,4 @@ The scoresheet has the following limitations:
     * You can !undo until you get to tossup 28, then export it
 * It will only work for up to 2 teams.
 * It will only work as long as each team has 6 players or less.
+* Users and servers have a daily export limit. At the time of this writing, users can export 50 scoresheets a day, and 1000 scoresheets can be exported from a server.
