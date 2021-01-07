@@ -10,3 +10,9 @@
         * Binary. In the above example, you would enter `110`
         * If there were no points in the bonus, you can enter `0`
         * If the team got all parts right, you can enter `30`
+
+* How do I see the score?
+    * Use the `!score` command
+
+* Is there a more detailed version of `!score` that shows the score during each round?
+    * Yes, use `!gameReport`
