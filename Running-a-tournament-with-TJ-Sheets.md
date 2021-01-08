@@ -1,6 +1,6 @@
 ## Running the tournament (TJ Sheets)
 
-1. Follow the instructions for creating the TJ Sheets control sheet and room scoresheets
+1. Follow the instructions for creating the TJ Sheets control sheet and room scoresheets (steps 1-4 in the instructions)
 2. Create your tournament server
 3. Invite the bot by clicking on [this link](https://discordapp.com/oauth2/authorize?client_id=469025702885326849&scope=bot)
 4. Add a role for the bot that gives it the following permissions:
