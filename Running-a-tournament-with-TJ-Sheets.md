@@ -24,6 +24,7 @@
 ## Limitations
 
 The scoresheet has the following limitations:
+* The bot will use the user's nicknames or usernames in Discord to fill out the scoresheet, so they cannot change them in the server between setting the rosters and exporting a scoresheet. Otherwise, the scoresheet will have errors and the SQBS export will fail.
 * It will only track up to 24 tossups, and only 20 bonuses. It will currently fail to export if you have read more than 24 questions.
     * You can !undo until you get to tossup 24, then export it.
 * It will only work for up to 2 teams.
