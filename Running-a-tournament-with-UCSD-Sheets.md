@@ -8,12 +8,14 @@
     * Embed Links
     * Send Messages
     * Mute Members
-5. Create the team roles. The roles must have a prefix in common, like *Team A*, *Team B*, etc.
-6. Have the server admin run `!setTeamRolePrefix *prefix*`. For example, if our teams are *Team A*, *Team B*, we would run `!setTeamRolePrefix Team`
-7. Assign players to these team roles
-8. Once everyone has joined, have the server admin run `!setRostersForUCSD *URL_to_control_sheet*`. For example, if https://docs.google.com/spreadsheets/d/1hwJJl5oz5VautZ3ckdV5Wo7YTTwIySMIu07nwSqvSHM was the link to your Control Room sheet, then run `!setRostersForUCSD https://docs.google.com/spreadsheets/d/1hwJJl5oz5VautZ3ckdV5Wo7YTTwIySMIu07nwSqvSHM`.
-9. If you are using bonuses, have the server admin run `!enableBonusesByDefault`. This makes every game use bonuses in the server.
-10. For each game
+5. Create a reader role for readers. If you create multiple reader roles, then they should begin with a common prefix.
+6. Have the server admin run `!setReaderRolePrefix *prefix*`. For example, if the reader role is *Reader*, we would run `!setReaderRolePrefix Reader`.
+7. Create the team roles. The roles must have a prefix in common, like *Team A*, *Team B*, etc.
+8. Have the server admin run `!setTeamRolePrefix *prefix*`. For example, if our teams are *Team A*, *Team B*, we would run `!setTeamRolePrefix Team`
+9. Assign players to these team roles
+10. Once everyone has joined, have the server admin run `!setRostersForUCSD *URL_to_control_sheet*`. For example, if https://docs.google.com/spreadsheets/d/1hwJJl5oz5VautZ3ckdV5Wo7YTTwIySMIu07nwSqvSHM was the link to your Control Room sheet, then run `!setRostersForUCSD https://docs.google.com/spreadsheets/d/1hwJJl5oz5VautZ3ckdV5Wo7YTTwIySMIu07nwSqvSHM`.
+11. If you are using bonuses, have the server admin run `!enableBonusesByDefault`. This makes every game use bonuses in the server.
+12. For each game
     1. The reader types in `!read` to make the bot start scorekeeping
     2. Follow the instructions in [[Gameplay]] to keep score
     3. When you are ready to create the scoresheet, run `!exportToUCSD *URL_to_scoresheet* *round_number*`. The bot will try to update the scoresheet, and tell you if it was successful.
