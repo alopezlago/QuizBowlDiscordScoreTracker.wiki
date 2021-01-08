@@ -16,3 +16,6 @@
 
 * Is there a more detailed version of `!score` that shows the score during each round?
     * Yes, use `!gameReport`
+
+* How can I withdraw my buzz?
+    * The player can use `wd` to withdraw
