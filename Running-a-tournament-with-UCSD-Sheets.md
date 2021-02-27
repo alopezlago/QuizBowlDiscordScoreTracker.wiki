@@ -14,7 +14,6 @@
 8. Have the server admin run `!setTeamRolePrefix *prefix*`. For example, if our teams are *Team A*, *Team B*, we would run `!setTeamRolePrefix Team`
 9. Assign players to these team roles
 10. Once everyone has joined, have the server admin run `!setRostersForUCSD *URL_to_control_sheet*`. For example, if https://docs.google.com/spreadsheets/d/1hwJJl5oz5VautZ3ckdV5Wo7YTTwIySMIu07nwSqvSHM was the link to your Control Room sheet, then run `!setRostersForUCSD https://docs.google.com/spreadsheets/d/1hwJJl5oz5VautZ3ckdV5Wo7YTTwIySMIu07nwSqvSHM`.
-    * Note: until [this issue](https://github.com/alopezlago/QuizBowlDiscordScoreTracker/issues/86) is fixed, you must do this in a room in which all roles have access to, otherwise it won't include all of the teams.
 11. If you are using bonuses, have the server admin run `!enableBonusesByDefault`. This makes every game use bonuses in the server.
 12. For each game
     1. The reader types in `!read` to make the bot start scorekeeping
