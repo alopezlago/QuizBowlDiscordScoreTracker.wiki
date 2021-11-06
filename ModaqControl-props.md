@@ -12,4 +12,15 @@ All `IModaqControlProps` fields are optional.
 - `storeName`: The name of the localStorage field where the state is stored. State is only stored if `persistState` isn't set to `false`.
 - `yappServiceUrl`: The URL to the Yet Another Packet Parser (YAPP) server, which parses packets in the DOCX format for MODAQ to read. This is needed to read .docx packet files; otherwise, the packet either needs to be passed in through the `packet` prop, or the user has to choose a pre-parsed packet in the JSON format.
 
+## `IPacket`
+
+- `tossups`: An array of `ITossup` tossup questions.
+- `bonuses`: An array of `IBonus` bonus questions. This is optional, since some formats omit bonuses.
+
+## `IPlayer`
+
+- `name`: Name of the player. This must be unique per team.
+- `teamName`: Name of the team. There must be two unique team names in the array of players.
+- `isStarter`: If the player is in the starting lineup, then set this to `true`. Set it to `false` otherwise.
+
 
