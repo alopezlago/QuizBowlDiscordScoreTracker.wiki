@@ -12,15 +12,28 @@ All `IModaqControlProps` fields are optional.
 - `storeName`: The name of the localStorage field where the state is stored. State is only stored if `persistState` isn't set to `false`.
 - `yappServiceUrl`: The URL to the Yet Another Packet Parser (YAPP) server, which parses packets in the DOCX format for MODAQ to read. This is needed to read .docx packet files; otherwise, the packet either needs to be passed in through the `packet` prop, or the user has to choose a pre-parsed packet in the JSON format.
 
+## `IBonus`
+
+- `answers`: An array of answers for each bonus part. The length of this array must match the length of the `parts` and `values` arrays.
+- `difficultyModifiers` (optional): A character (e for easy, m for medium, h for hard) indicating the difficulty of a part. This must match the length of the `parts` array.
+- `leadin`: The leadin to the bonus.
+- `number`: Bonus number. This isn't used and may be removed in a future version.
+- `values`: The number of points each part is worth. This must match the length of the `parts` array.
+
 ## `IPacket`
 
+- `bonuses` (optional): An array of `IBonus` bonus questions. This is optional since some formats omit bonuses.
 - `tossups`: An array of `ITossup` tossup questions.
-- `bonuses`: An array of `IBonus` bonus questions. This is optional, since some formats omit bonuses.
 
 ## `IPlayer`
 
+- `isStarter`: If the player is in the starting lineup, then set this to `true`. Set it to `false` otherwise.
 - `name`: Name of the player. This must be unique per team.
 - `teamName`: Name of the team. There must be two unique team names in the array of players.
-- `isStarter`: If the player is in the starting lineup, then set this to `true`. Set it to `false` otherwise.
 
 
+## `ITossup`
+
+- `answer`: Tossup answer.
+- `number`: Tossup number. This isn't used, and may be removed in a future version.
+- `question`: Question text for the tossup.
