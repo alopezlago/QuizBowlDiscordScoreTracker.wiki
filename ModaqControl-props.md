@@ -4,7 +4,7 @@ All `IModaqControlProps` fields are optional.
 
 - `buildVersion`: The version you want to show in the Help dialog.
 - `customExport`: Changes the export options to a single button in the top menu, and calls the `onExport` method when its clicked. This is passed in as an `ICustomExport` instance.
-- `gameExport`: Format-specific rules for the game, such as the number of points per power or if overtime has bonuses. Passed in as an `IGameFormat` instance.
+- `gameFormat`: Format-specific rules for the game, such as the number of points per power or if overtime has bonuses. Passed in as an `IGameFormat` instance.
 - `googleClientId`: The client ID of the Google application the host uses to connect to Google Sheets. This is needed for loading and saving games to TJ Sheets and UCSD Sheets.
 - `packet`: The packet of questions as an `IPacket` instance.
 - `persistState`: Determines if the MODAQ control should persist its state locally between sessions. When users refresh the page, they will see the same packet and teams. This can only be set on the first render. Defaults to `true`.
